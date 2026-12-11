@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng nhập</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="login-card" aria-labelledby="login-title">
+        <a class="brand" href="#" aria-label="Trang chủ khen">
+          <span class="brand-mark" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+          <span>khen</span>
+        </a>
+
+        <div class="login-content">
+          <header class="login-header">
+            <p class="eyebrow">xin chao</p>
+            <h1 id="login-title">em an com chua
+            </h1>
+            <p>Nhập thông tin của bạn để truy cập tài khoản.</p>
+          </header>
+
+          <form id="login-form" novalidate>
+            <div class="field">
+              <label for="email">Email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="ten@congty.com"
+                autocomplete="email"
+                required
+              />
+              <span class="error-message" id="email-error"></span>
+            </div>
+
+            <div class="field">
+              <div class="label-row">
+                <label for="password">Mật khẩu</label>
+                <a href="#" class="forgot-link">Quên mật khẩu?</a>
+              </div>
+              <div class="password-wrap">
+                <input
+                  id="password"
+                  name="password"
+                  type="password"
+                  placeholder="Nhập mật khẩu"
+                  autocomplete="current-password"
+                  required
+                  minlength="6"
+                />
+                <button
+                  class="password-toggle"
+                  type="button"
+                  aria-label="Hiện mật khẩu"
+                  aria-pressed="false"
+                >
+                  <svg class="eye-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z" />
+                    <circle cx="12" cy="12" r="2.5" />
+                  </svg>
+                </button>
+              </div>
+              <span class="error-message" id="password-error"></span>
+            </div>
+
+            <label class="remember">
+              <input type="checkbox" name="remember" />
+              <span class="checkmark" aria-hidden="true">
+                <svg viewBox="0 0 12 12"><path d="m2.2 6.2 2.3 2.3 5.3-5.3" /></svg>
+              </span>
+              <span>Ghi nhớ đăng nhập</span>
+            </label>
+
+            <button class="submit-button" type="submit">
+              <span>Đăng nhập</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </button>
+          </form>
+
+          <div class="divider"><span>hoặc tiếp tục với</span></div>
+
+          <button class="social-button" type="button" id="google-button">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#4285F4" d="M21.35 12.2c0-.74-.07-1.29-.22-1.85H12v3.56h5.37a4.7 4.7 0 0 1-2 3.1l-.02.11 2.9 2.24.2.02c1.85-1.71 2.9-4.23 2.9-7.18Z" />
+              <path fill="#34A853" d="M12 21.6c2.65 0 4.87-.87 6.5-2.37l-3.1-2.37c-.83.56-1.94.95-3.4.95a5.9 5.9 0 0 1-5.58-4.08l-.11.01-3.03 2.34-.04.11A9.88 9.88 0 0 0 12 21.6Z" />
+              <path fill="#FBBC05" d="M6.42 13.73a5.9 5.9 0 0 1 0-3.46V10.16l-3.07-2.38-.1.02a9.9 9.9 0 0 0 0 8.91l3.17-2.98Z" />
+              <path fill="#EA4335" d="M12 6.19c1.84 0 3.08.79 3.78 1.45l2.76-2.69A9.38 9.38 0 0 0 12 2.4a9.88 9.88 0 0 0-8.76 5.4l3.17 2.47A5.92 5.92 0 0 1 12 6.19Z" />
+            </svg>
+            <span>Google</span>
+          </button>
+
+          <p class="signup">
+            Chưa có tài khoản?
+            <a href="#">Tạo tài khoản</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">
+      <span class="toast-icon">✓</span>
+      <span>Thông tin đăng nhập hợp lệ</span>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
